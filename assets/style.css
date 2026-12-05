@@ -154,6 +154,27 @@ a:hover {
   text-decoration-color: var(--underline-hover);
 }
 
+footer {
+  padding: 2.5rem 0 3rem;
+}
+
+footer::before {
+  content: "";
+  display: block;
+  width: 3.125rem;
+  height: 1px;
+  background: #ededed;
+  margin-bottom: 2rem;
+}
+
+footer p {
+  padding-top: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 460;
+  letter-spacing: -0.0025rem;
+}
+
 @keyframes staggerIn {
   from {
     opacity: 0;
