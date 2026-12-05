@@ -5,35 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <title>Yichen Zhu</title>
-  <link rel="stylesheet" href="./assets/site.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-<main>
-  <h1>Yichen Zhu</h1>
+  <main>
+    <header>
+      <h1>Yichen Zhu</h1>
+      <time datetime="2026-12-04">Updated Dec 4, 2026</time>
+    </header>
 
-  <h2>Contact</h2>
-  <ul>
-    <li><a href="https://twitter.com/_yichenzhu">@_yichenzhu</a> on 𝕏</li>
-    <li><a href="https://github.com/yichenzhu1">@yichenzhu1</a> on GitHub</li>
-    <li>
-    <a id="contact-email" aria-label="Email Me">Email Me</a>
-    <noscript>(yichen [at] yichenzhu [dot] com)</noscript>
-    via email
-    <script>
-      (() => {
-        const e = document.getElementById("contact-email");
-        const a = ["yi", "chen", "@", "yichen", "zhu", ".com"].join("");
-        e.href = "mai" + "lto:" + a;
-        e.textContent = a;
-        e.setAttribute("aria-label", "Email " + a);
-      })();
-    </script>
-  </li>
-  </ul>
+    <h2>Contact</h2>
+    <ul>
+      <li><a href="https://twitter.com/_yichenzhu" target="_blank" rel="noopener noreferrer">@_yichenzhu</a> on 𝕏</li>
+      <li><a href="https://github.com/yichenzhu1" target="_blank" rel="noopener noreferrer">@yichenzhu1</a> on GitHub</li>
+      <li>
+        <a id="contact-email" aria-label="Email Me">Email Me</a>
+        <noscript>(yichen [at] yichenzhu [dot] com)</noscript>
+        via email
+        <script>
+          (() => {
+            const e = document.getElementById("contact-email");
+            const a = ["yi", "chen", "@", "yichen", "zhu", ".com"].join("");
+            e.href = "mai" + "lto:" + a;
+            e.textContent = a;
+            e.setAttribute("aria-label", "Email " + a);
+          })();
+        </script>
+      </li>
+    </ul>
 
-  <h2>Interests</h2>
-  <p></p>I love to build and share.</p>
-  <ul>
-    <li><p>I have a poorly written <a href="https://yichenzhu.bearblog.dev">blog</a>.</p></li>
-  </ul>
+    <h2>Interests</h2>
+    <p>I love to build and share.</p>
+    <ul>
+      <li>I have a poorly written <a href="https://yichenzhu.bearblog.dev" target="_blank" rel="noopener noreferrer">blog</a>.</li>
+    </ul>
+  </main>
+</body>
 </html>
