@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/style.css?v=3">
 </head>
 <body>
   <main>
@@ -19,19 +19,16 @@
 
     <h2>Contact</h2>
     <ul>
-      <li><a href="https://twitter.com/_yichenzhu" target="_blank" rel="noopener noreferrer">@_yichenzhu</a> on 𝕏</li>
-      <li><a href="https://github.com/yichenzhu1" target="_blank" rel="noopener noreferrer">@yichenzhu1</a> on GitHub</li>
+      <li><a href="https://x.com/_yichenzhu" target="_blank" rel="noopener">@_yichenzhu</a> on 𝕏</li>
+      <li><a href="https://github.com/yichenzhu1" target="_blank" rel="noopener">@yichenzhu1</a> on GitHub</li>
       <li>
-        <a id="contact-email" aria-label="Email Me">Email Me</a>
-        <noscript>(yichen [at] yichenzhu [dot] com)</noscript>
-        via email
+        <a id="contact-email"></a><noscript>yichen [at] yichenzhu [dot] com</noscript> via email
         <script>
           (() => {
             const e = document.getElementById("contact-email");
             const a = ["yi", "chen", "@", "yichen", "zhu", ".com"].join("");
             e.href = "mai" + "lto:" + a;
             e.textContent = a;
-            e.setAttribute("aria-label", "Email " + a);
           })();
         </script>
       </li>
@@ -40,10 +37,11 @@
     <h2>Interests</h2>
     <p>I love to build and share.</p>
     <ul>
-      <li>I have a poorly written <a href="https://yichenzhu.bearblog.dev" target="_blank" rel="noopener noreferrer">blog</a>.</li>
+      <li>I have a poorly written <a href="https://yichenzhu.bearblog.dev" target="_blank" rel="noopener">blog</a>.</li>
     </ul>
+
     <footer>
-      <p>Design inspired by <a href="https://benji.org" target="_blank" rel="noopener noreferrer">Benji Taylor</a>.</p>
+      <p>Design inspired by <a href="https://benji.org" target="_blank" rel="noopener">Benji Taylor</a>.</p>
     </footer>
   </main>
 </body>
